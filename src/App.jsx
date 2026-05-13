@@ -1,5 +1,6 @@
 import './App.css';
 
+import { Analytics } from '@vercel/analytics/react';
 import { Route, Routes } from 'react-router-dom';
 
 import RequireAuth from './Components/Auth/RequireAuth';
@@ -55,6 +56,7 @@ function App() {
         </Route>
         <Route path="*" element={<NotFound />}></Route>
       </Routes>
+      <Analytics />
     </>
   )
 }
